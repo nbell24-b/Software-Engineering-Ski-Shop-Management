@@ -1,7 +1,7 @@
 Ski Rental Manager
-Installation-----
--[IntelliJ IDEA](https://www.jetbrains.com/idea/) (Community Edition works)
--Java JDK [version, e.g. 17+]
+Installation
+[IntelliJ IDEA](https://www.jetbrains.com/idea/) (Community Edition works)
+Java JDK [version, e.g. 17+]
 1. Clone the repository:
 2. click code -> Download ZIP on GitHub and unzip it.
 3. Open IntelliJ choose File -> Open, and select the Ski-Rental-Manager folder.
