@@ -48,6 +48,9 @@ https://www.datacamp.com/cheat-sheet/sql-basics-cheat-sheet
 Model
 String sql = "SELECT COUNT(*) AS count FROM Product_Rental WHERE Product_ID = ?";
 https://www.tutorialspoint.com/how-to-get-the-row-count-in-jdbc
+Model: used for getting the last insert from rental so that we can add it to our join table
+"SELECT last_insert_rowid() AS id")) {
+https://sqlite.org/c3ref/last_insert_rowid.html
 
 
 Features and Technology
@@ -70,6 +73,4 @@ Notable Features
 Nathan Bell
 Mathematics & Computer Science, Western Colorado University
 https://www.linkedin.com/in/nathaniel-j-bell/ (Nathanbell0001@gmail.com)
-Model: used for getting the last insert from rental so that we can add it to our join table
-"SELECT last_insert_rowid() AS id")) {
-https://sqlite.org/c3ref/last_insert_rowid.html
+
